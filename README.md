@@ -12,7 +12,7 @@ The dashboard was designed to demonstrate data modelling, DAX, visualisation, an
 
 > *(Replace the image below with your latest dashboard screenshot)*
 
-![Amazon Prime Dashboard](Dashboard.png)
+![Amazon Prime Dashboard](PrimeVideoDash.png)
 
 ---
 
